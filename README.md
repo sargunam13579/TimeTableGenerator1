@@ -1,4 +1,4 @@
-# TimetableAI — College Timetable Generator
+#  timetable — College Timetable Generator
 
 A clash-free timetable generator for Anna University affiliated engineering colleges.
 
@@ -12,11 +12,11 @@ Built with: **React + Vite + Tailwind CSS + Supabase**
 Download from https://nodejs.org (LTS version)
 
 ### Step 2 — Extract this ZIP
-Extract to any folder, e.g. `Desktop/timetable-ai`
+Extract to any folder, e.g. `Desktop/timetable`
 
 ### Step 3 — Open in VS Code
 ```
-File → Open Folder → select timetable-ai folder
+File → Open Folder → select timetable folder
 ```
 
 ### Step 4 — Set up Supabase
@@ -65,7 +65,7 @@ Open http://localhost:5173 in Chrome
 ## 📁 Project Structure
 
 ```
-timetable-ai/
+timetable /
 ├── src/
 │   ├── components/
 │   │   ├── Layout.jsx        ← Sidebar + navigation
@@ -125,4 +125,4 @@ timetable-ai/
 
 ---
 
-## 🔧 Built by TimetableAI
+## 🔧 Built by  timetable
